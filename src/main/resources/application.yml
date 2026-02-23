@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: simple-agent
+
+logging:
+  level:
+    root: INFO
+    com.venkat.agent: DEBUG
